@@ -1,4 +1,4 @@
-[!Go]#Go
+[!Go](#Go)
 #Python
 #Java
 #JS

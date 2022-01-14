@@ -10,11 +10,11 @@ Shell
 2. 遍历go程序引入的包，然后按照相反的顺序执行各个包的init函数；
 
 Shell
-1.变量定义及赋值
+1. 变量定义及赋值
    * 显示赋值：username="tom"
    * 键盘读入: read -p "Please input username: " username
    * 位置变量: $1
-2.条件测试
+2. 条件测试
    * 文件判断
    * 字符串比较
    * 数值比较

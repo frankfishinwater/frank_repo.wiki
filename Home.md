@@ -19,11 +19,11 @@ Shell
 
 Shell
 1.变量定义及赋值
-   显示赋值：username="tom"
-   键盘读入: read -p "Please input username: " username
-   位置变量: $1
+   #显示赋值：username="tom"
+   #键盘读入: read -p "Please input username: " username
+   #位置变量: $1
 2.条件测试
-   文件判断
-   字符串比较
-   数值比较
+   #文件判断
+   #字符串比较
+   #数值比较
 
